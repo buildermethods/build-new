@@ -26,7 +26,7 @@ bin/brakeman           # Security scanning
 
 ## Merging to main triggers a deployment
 
-Merging anything into `main` automatically triggers a production deployment on Hatchbox. When the user asks you to merge into `main`, treat that request as authorization to ship — the deployment is the intended outcome, so go ahead and merge without pausing to ask for separate permission to deploy.
+Merging anything into `main` automatically triggers a production deployment on Hatchbox. Finish and test the work on a branch, then follow the owner's own release process, which decides when the branch merges and who merges it. Approval of the work is not by itself a go-ahead to merge or push to `main`.
 
 After completing a merge into `main`, make it easy for the user to watch the deployment:
 
