@@ -2,6 +2,11 @@
 
 Versions are numbered using the release date in `YYYY.MM.DD` format.
 
+## 2027.1.1
+
+- Security: updated Ruby from 3.3.6 to 3.3.14, which fixes CVE-2026-132825 and [six related vulnerabilities](https://www.ruby-lang.org/en/news/2026/11/18/multiple-vulnerabilities-in-regexp-and-string/). Apps built on an earlier version should move to Ruby 3.3.14 and redeploy, so that every web and job process restarts on it. Updating gems doesn't fix this.
+- The `Gemfile` now sets the Ruby version too, so installs and hosts that don't read `.ruby-version` use the same one. When you change Ruby, update both files and run `bundle lock`.
+
 ## 2026.11.10
 
 - Security: `db/seeds.rb` now creates the `user@test.com` and `admin@test.com` logins only in development. They used to be created in every environment, including production on the first `db:prepare` deploy. Apps built on an earlier version should delete both accounts from staging and production.

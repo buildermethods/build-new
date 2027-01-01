@@ -361,5 +361,8 @@ DEPENDENCIES
   vite_rails (~> 3.0)
   web-console
 
+RUBY VERSION
+   ruby 3.3.14p208
+
 BUNDLED WITH
    2.6.6

@@ -15,7 +15,7 @@ A single-server cluster with all roles is fine for a small app. Split them later
 
 Make sure the server image has compatible Ruby and Node versions — this app expects:
 
-- Ruby `3.3.6` (from `.ruby-version`)
+- Ruby `3.3.14` (from `.ruby-version`)
 - Node `22.12.0` (from `.nvmrc`)
 
 ## 2. Create the app

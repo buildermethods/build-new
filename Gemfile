@@ -1,5 +1,8 @@
 source "https://rubygems.org"
 
+# Keep in sync with .ruby-version
+ruby "3.3.14"
+
 # Bundle edge Rails instead: gem "rails", github: "rails/rails", branch: "main"
 gem "rails", "~> 8.1.0"
 # The modern asset pipeline for Rails [https://github.com/rails/propshaft]
